@@ -1,0 +1,151 @@
+/* ==============================
+   RESET
+============================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background: #f7f7f7;
+  color: #333;
+}
+
+/* ==============================
+   HEADER
+============================== */
+.header {
+  width: 100%;
+  background: #ffffff;
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+}
+
+.header .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+nav a {
+  margin-left: 18px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #0077ff;
+}
+
+/* ==============================
+   SEARCH
+============================== */
+.search-bar {
+  margin: 25px auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.search-bar input,
+.search-bar select,
+.search-bar button {
+  padding: 10px 14px;
+  font-size: 16px;
+}
+
+.search-bar button {
+  background: #0077ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background: #005fd6;
+}
+
+/* ==============================
+   GRID
+============================== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ==============================
+   CARD
+============================== */
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card-img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-body h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.card-body p {
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.favorite-btn {
+  width: 100%;
+  padding: 10px;
+  background: #ff4b4b;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.favorite-btn:hover {
+  background: #d93636;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+.footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+  background: #ffffff;
+  border-top: 1px solid #e5e5e5;
+}
